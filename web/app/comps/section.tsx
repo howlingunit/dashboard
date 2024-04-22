@@ -106,11 +106,11 @@ export function Section(props:myProps) {
   }
 
   return (
-    <div className='relative flex flex-col items-center justify-start gap-4 m-5 border-4 rounded-2xl border-gray-800 p-5 pt-5'>
+    <div className='relative flex flex-col items-center justify-start gap-4 m-5 border-4 rounded-lg border-gray-800 p-5 pt-5'>
       <h1 className=' text-4xl bg-black -translate-y-11 px-10 rounded-full'>{props.title}</h1>
 
       <button onClick={removeSelf} className='-translate-y-12 self-start p-2 bg-gray-800 rounded-full hover:bg-slate-600 duration-500'>X</button>
-      <div className='flex flex-wrap justify-start gap-4 -translate-y-8'>
+      <div className='flex flex-wrap justify-start gap-4 -translate-y-8 md:items-start'>
 
 
         {props.cards}
@@ -129,7 +129,7 @@ export function Section(props:myProps) {
 
         ):(
 
-          <div className='bg-[#00b4d8] p-5 h-fit rounded-xl max-w-xs flex flex-col gap-2 cursor-pointer hover:bg-[#03045e] duration-300' onClick={() => setIsBuilding(true)} >
+          <div className='bg-[#00b4d8] px-5 py-4 h-fit rounded flex flex-col cursor-pointer hover:bg-[#03045e] duration-300' onClick={() => setIsBuilding(true)} >
             <h2 className='text-6xl'>+</h2>
           </div>
 
