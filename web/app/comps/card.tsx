@@ -2,7 +2,6 @@ import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import * as db from '../db'
-import { getImageSize } from 'next/dist/server/image-optimizer'
 
 interface myProps {
     title: string

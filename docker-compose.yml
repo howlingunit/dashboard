@@ -12,7 +12,7 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: examplepassword
     networks:
       - dashboard-private
-    restart: unless-stoped
+    restart: unless-stopped
 
   api:
     build:
@@ -27,7 +27,7 @@ services:
     networks:
       - dashboard-private
       - dashboard-public
-    restart: unless-stoped
+    restart: unless-stopped
 
   web:
     build:
@@ -39,7 +39,7 @@ services:
       - "3000:3000"
     networks:
       - dashboard-public
-    restart: unless-stoped
+    restart: unless-stopped
 
 volumes:
   mongodb_data:
